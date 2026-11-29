@@ -1,18 +1,15 @@
 terraform {
   required_providers {
     iosxe = {
-      source  = "CiscoDevNet/iosxe"
-      version = "0.1.1"
+      source = "CiscoDevNet/iosxe"
     }
   }
 }
 
 provider "iosxe" {
-  request_timeout = 30
-  insecure        = false
-  address         = var.address
-  username        = var.username
-  password        = var.password
+  host     = "192.168.157.139"
+  username = var.username
+  password = var.password
 }
 
 resource "iosxe_vlan" "example" {
