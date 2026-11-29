@@ -16,3 +16,8 @@ resource "iosxe_vlan" "example" {
   vlan_id = 511
   name    = "VLAN511"
 }
+
+resource "iosxe_vlan" "vlan30" {
+  vlan_id = 30
+  name    = "VLAN30"
+}
